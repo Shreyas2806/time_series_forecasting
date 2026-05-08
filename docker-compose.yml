@@ -1,0 +1,37 @@
+version: "3.9"
+
+services:
+  forecasting-api:
+    build: .
+    container_name: ts_forecasting_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./plots:/app/plots
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Optional: run training before API starts
+  trainer:
+    build: .
+    container_name: ts_forecasting_trainer
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./plots:/app/plots
+      - ./logs:/app/logs
+    command: >
+      sh -c "python main.py generate &&
+             python main.py train &&
+             python main.py evaluate"
+    profiles:
+      - training

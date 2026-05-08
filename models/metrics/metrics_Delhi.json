@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Delhi",
+    "model": "ARIMA",
+    "MAE": 8520.9191,
+    "RMSE": 9228.5237,
+    "MAPE": 5.0526
+  },
+  {
+    "state": "Delhi",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Delhi",
+    "model": "XGBoost",
+    "MAE": 10194.4213,
+    "RMSE": 13044.3383,
+    "MAPE": 5.9935
+  },
+  {
+    "state": "Delhi",
+    "model": "LSTM",
+    "MAE": 10352.9245,
+    "RMSE": 12541.1846,
+    "MAPE": 6.0486
+  }
+]

@@ -1,0 +1,582 @@
+{
+  "Delhi": [
+    {
+      "date": "2021-01-04",
+      "sales": 60593.04,
+      "z_score": NaN,
+      "iso_score": -0.0089,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-12-27",
+      "sales": 171659.94,
+      "z_score": 2.341,
+      "iso_score": -0.006,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-10",
+      "sales": 96354.7,
+      "z_score": -1.475,
+      "iso_score": -0.0216,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 193229.94,
+      "z_score": 2.294,
+      "iso_score": -0.0778,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 114609.62,
+      "z_score": -1.404,
+      "iso_score": -0.0133,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-23",
+      "sales": 102527.69,
+      "z_score": -1.205,
+      "iso_score": -0.0221,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-30",
+      "sales": 190379.1,
+      "z_score": 1.415,
+      "iso_score": -0.0077,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 199235.57,
+      "z_score": 2.131,
+      "iso_score": -0.0574,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Gujarat": [
+    {
+      "date": "2021-01-04",
+      "sales": 54354.86,
+      "z_score": NaN,
+      "iso_score": -0.0263,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-12-27",
+      "sales": 154146.34,
+      "z_score": 2.419,
+      "iso_score": -0.0439,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-10",
+      "sales": 88133.31,
+      "z_score": -1.54,
+      "iso_score": -0.0556,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 160448.38,
+      "z_score": 2.388,
+      "iso_score": -0.0001,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 100825.25,
+      "z_score": -1.611,
+      "iso_score": -0.0712,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-16",
+      "sales": 99571.53,
+      "z_score": -1.334,
+      "iso_score": -0.0215,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-30",
+      "sales": 172345.55,
+      "z_score": 1.636,
+      "iso_score": -0.0465,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 179307.61,
+      "z_score": 2.082,
+      "iso_score": -0.1003,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Karnataka": [
+    {
+      "date": "2021-01-04",
+      "sales": 51286.25,
+      "z_score": NaN,
+      "iso_score": -0.0099,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-12-27",
+      "sales": 151309.58,
+      "z_score": 2.336,
+      "iso_score": -0.0078,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-10",
+      "sales": 85909.16,
+      "z_score": -1.47,
+      "iso_score": -0.0228,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-10-24",
+      "sales": 159418.4,
+      "z_score": 1.562,
+      "iso_score": -0.001,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 179540.74,
+      "z_score": 2.389,
+      "iso_score": -0.1032,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-16",
+      "sales": 98258.22,
+      "z_score": -1.268,
+      "iso_score": -0.0062,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-16",
+      "sales": 181128.03,
+      "z_score": 2.014,
+      "iso_score": -0.0532,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 183221.04,
+      "z_score": 2.075,
+      "iso_score": -0.054,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Kerala": [
+    {
+      "date": "2021-03-29",
+      "sales": 71932.8,
+      "z_score": 2.303,
+      "iso_score": -0.0062,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-10-11",
+      "sales": 91396.4,
+      "z_score": 2.361,
+      "iso_score": -0.0216,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-10",
+      "sales": 57366.6,
+      "z_score": -1.595,
+      "iso_score": -0.0332,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-10-10",
+      "sales": 106660.2,
+      "z_score": 2.094,
+      "iso_score": -0.0618,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 116744.68,
+      "z_score": 2.255,
+      "iso_score": -0.0578,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 66154.98,
+      "z_score": -1.612,
+      "iso_score": -0.085,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-30",
+      "sales": 117117.78,
+      "z_score": 1.577,
+      "iso_score": -0.0339,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 123242.85,
+      "z_score": 2.262,
+      "iso_score": -0.0829,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Maharashtra": [
+    {
+      "date": "2021-01-04",
+      "sales": 65371.82,
+      "z_score": NaN,
+      "iso_score": -0.0235,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-12-27",
+      "sales": 202496.26,
+      "z_score": 2.398,
+      "iso_score": -0.0543,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-17",
+      "sales": 104693.82,
+      "z_score": -1.498,
+      "iso_score": -0.0745,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 220039.65,
+      "z_score": 2.451,
+      "iso_score": -0.1158,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 120970.41,
+      "z_score": -1.543,
+      "iso_score": -0.0605,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-16",
+      "sales": 120878.21,
+      "z_score": -1.23,
+      "iso_score": -0.0147,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-16",
+      "sales": 212836.96,
+      "z_score": 1.943,
+      "iso_score": -0.0638,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 222741.65,
+      "z_score": 2.302,
+      "iso_score": -0.0648,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Rajasthan": [
+    {
+      "date": "2021-01-04",
+      "sales": 34614.28,
+      "z_score": NaN,
+      "iso_score": -0.0031,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-03-29",
+      "sales": 74960.44,
+      "z_score": 2.303,
+      "iso_score": -0.0105,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-17",
+      "sales": 58193.98,
+      "z_score": -1.386,
+      "iso_score": -0.0219,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 115776.71,
+      "z_score": 2.317,
+      "iso_score": -0.089,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 68971.15,
+      "z_score": -1.562,
+      "iso_score": -0.0641,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-23",
+      "sales": 60386.73,
+      "z_score": -1.37,
+      "iso_score": -0.0632,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-03-27",
+      "sales": 101563.7,
+      "z_score": 2.141,
+      "iso_score": -0.0139,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 122934.67,
+      "z_score": 2.037,
+      "iso_score": -0.0843,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Tamil Nadu": [
+    {
+      "date": "2021-01-04",
+      "sales": 47022.84,
+      "z_score": NaN,
+      "iso_score": -0.0205,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-08-16",
+      "sales": 119567.13,
+      "z_score": 2.388,
+      "iso_score": -0.0344,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-10",
+      "sales": 78026.08,
+      "z_score": -1.554,
+      "iso_score": -0.0376,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-24",
+      "sales": 73876.73,
+      "z_score": -1.202,
+      "iso_score": -0.001,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 149006.34,
+      "z_score": 2.338,
+      "iso_score": -0.0104,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 100276.68,
+      "z_score": -1.372,
+      "iso_score": -0.008,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-16",
+      "sales": 90462.95,
+      "z_score": -1.472,
+      "iso_score": -0.0456,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 160819.76,
+      "z_score": 2.353,
+      "iso_score": -0.0944,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Telangana": [
+    {
+      "date": "2021-01-04",
+      "sales": 43378.05,
+      "z_score": NaN,
+      "iso_score": -0.0039,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-10",
+      "sales": 71680.28,
+      "z_score": -1.634,
+      "iso_score": -0.0848,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-24",
+      "sales": 71537.23,
+      "z_score": -1.147,
+      "iso_score": -0.0053,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 140607.37,
+      "z_score": 2.363,
+      "iso_score": -0.0006,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 89691.48,
+      "z_score": -1.472,
+      "iso_score": -0.0416,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-23",
+      "sales": 80207.79,
+      "z_score": -1.306,
+      "iso_score": -0.0588,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-30",
+      "sales": 151645.27,
+      "z_score": 1.572,
+      "iso_score": -0.048,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 159345.42,
+      "z_score": 2.423,
+      "iso_score": -0.1032,
+      "severity": "MEDIUM"
+    }
+  ],
+  "Uttar Pradesh": [
+    {
+      "date": "2022-01-10",
+      "sales": 67781.12,
+      "z_score": -1.819,
+      "iso_score": -0.081,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-10-10",
+      "sales": 120826.62,
+      "z_score": 2.12,
+      "iso_score": -0.0053,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-11-28",
+      "sales": 87723.03,
+      "z_score": -1.54,
+      "iso_score": -0.0081,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 135168.92,
+      "z_score": 2.156,
+      "iso_score": -0.1046,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 74854.93,
+      "z_score": -1.472,
+      "iso_score": -0.0678,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-03-27",
+      "sales": 114634.5,
+      "z_score": 2.446,
+      "iso_score": -0.0323,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-09",
+      "sales": 131288.29,
+      "z_score": 1.939,
+      "iso_score": -0.0198,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-30",
+      "sales": 140308.94,
+      "z_score": 1.506,
+      "iso_score": -0.0745,
+      "severity": "MEDIUM"
+    }
+  ],
+  "West Bengal": [
+    {
+      "date": "2021-01-04",
+      "sales": 37137.25,
+      "z_score": NaN,
+      "iso_score": -0.0211,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2021-12-27",
+      "sales": 111839.53,
+      "z_score": 2.37,
+      "iso_score": -0.029,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-01-10",
+      "sales": 60875.16,
+      "z_score": -1.531,
+      "iso_score": -0.0934,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-08-15",
+      "sales": 104658.59,
+      "z_score": 2.424,
+      "iso_score": -0.0298,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2022-12-26",
+      "sales": 119096.44,
+      "z_score": 2.249,
+      "iso_score": -0.0564,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-01-09",
+      "sales": 74794.22,
+      "z_score": -1.592,
+      "iso_score": -0.0468,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-10-30",
+      "sales": 121293.93,
+      "z_score": 1.466,
+      "iso_score": -0.0452,
+      "severity": "MEDIUM"
+    },
+    {
+      "date": "2023-12-25",
+      "sales": 119497.5,
+      "z_score": 2.202,
+      "iso_score": -0.0073,
+      "severity": "MEDIUM"
+    }
+  ]
+}

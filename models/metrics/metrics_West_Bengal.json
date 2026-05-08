@@ -1,0 +1,30 @@
+[
+  {
+    "state": "West Bengal",
+    "model": "ARIMA",
+    "MAE": 4750.5811,
+    "RMSE": 6321.6852,
+    "MAPE": 4.4181
+  },
+  {
+    "state": "West Bengal",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "West Bengal",
+    "model": "XGBoost",
+    "MAE": 5122.0583,
+    "RMSE": 6698.6434,
+    "MAPE": 4.8186
+  },
+  {
+    "state": "West Bengal",
+    "model": "LSTM",
+    "MAE": 11776.182,
+    "RMSE": 12774.5942,
+    "MAPE": 11.883
+  }
+]

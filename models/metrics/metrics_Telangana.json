@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Telangana",
+    "model": "ARIMA",
+    "MAE": 7724.6292,
+    "RMSE": 9271.6994,
+    "MAPE": 5.8033
+  },
+  {
+    "state": "Telangana",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Telangana",
+    "model": "XGBoost",
+    "MAE": 8333.1673,
+    "RMSE": 9978.4318,
+    "MAPE": 6.1554
+  },
+  {
+    "state": "Telangana",
+    "model": "LSTM",
+    "MAE": 6199.358,
+    "RMSE": 10351.1477,
+    "MAPE": 4.2843
+  }
+]

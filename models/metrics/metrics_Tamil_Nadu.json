@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Tamil Nadu",
+    "model": "ARIMA",
+    "MAE": 9449.5036,
+    "RMSE": 10145.247,
+    "MAPE": 7.0476
+  },
+  {
+    "state": "Tamil Nadu",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Tamil Nadu",
+    "model": "XGBoost",
+    "MAE": 10863.6467,
+    "RMSE": 11964.3719,
+    "MAPE": 7.8647
+  },
+  {
+    "state": "Tamil Nadu",
+    "model": "LSTM",
+    "MAE": 12280.996,
+    "RMSE": 13472.1134,
+    "MAPE": 9.3451
+  }
+]

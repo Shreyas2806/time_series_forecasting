@@ -1,0 +1,622 @@
+{
+  "Delhi": [
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 9400.3613,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_1w",
+      "shap_value": 8679.0693,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -6654.0044,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 4812.9663,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 4472.9585,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 3456.8008,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 3037.9375,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -2258.7146,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 2224.8372,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_std_12w",
+      "shap_value": 1249.0969,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_std_4w",
+      "shap_value": 1126.2219,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_4w",
+      "shap_value": -782.0443,
+      "direction": "decreases_sales"
+    }
+  ],
+  "Gujarat": [
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 13294.7158,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 7335.5322,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 7333.3667,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -5615.9434,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_1w",
+      "shap_value": 3383.5671,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_std_12w",
+      "shap_value": -1969.1176,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "is_holiday_week",
+      "shap_value": 1751.616,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 1390.1539,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -1355.6216,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_std_4w",
+      "shap_value": -1135.1957,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "month",
+      "shap_value": -1074.9812,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_std_8w",
+      "shap_value": -930.7578,
+      "direction": "decreases_sales"
+    }
+  ],
+  "Karnataka": [
+    {
+      "feature": "lag_1w",
+      "shap_value": 14928.2559,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 11421.8662,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -8015.417,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 7283.897,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -6499.2773,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 3612.8022,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 3551.6072,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 2481.3909,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_8w",
+      "shap_value": -862.6418,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 815.9251,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_std_12w",
+      "shap_value": 733.0916,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "month",
+      "shap_value": -701.165,
+      "direction": "decreases_sales"
+    }
+  ],
+  "Kerala": [
+    {
+      "feature": "lag_1w",
+      "shap_value": 11080.8184,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -4660.3452,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 4079.4158,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 2358.281,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_8w",
+      "shap_value": 2097.6946,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 1950.8611,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_std_8w",
+      "shap_value": -1343.5685,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -1259.2549,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 999.834,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 972.359,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "is_holiday_week",
+      "shap_value": 861.9717,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_4w",
+      "shap_value": -695.1449,
+      "direction": "decreases_sales"
+    }
+  ],
+  "Maharashtra": [
+    {
+      "feature": "lag_1w",
+      "shap_value": 10140.7236,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 8603.0615,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 7639.3999,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -7500.0718,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 6560.1128,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 5333.9536,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -3922.8232,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 2818.738,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_4w",
+      "shap_value": -1217.3685,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "is_holiday_week",
+      "shap_value": 955.3893,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_4w",
+      "shap_value": -904.3568,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 807.6297,
+      "direction": "increases_sales"
+    }
+  ],
+  "Rajasthan": [
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 9344.6807,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 4995.1992,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 3608.6177,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": 2352.4849,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_1w",
+      "shap_value": 2305.1697,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -1816.3557,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 1510.4648,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_4w",
+      "shap_value": -1190.2258,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 1132.3708,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_4w",
+      "shap_value": -924.1133,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "is_holiday_week",
+      "shap_value": 665.6808,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_std_4w",
+      "shap_value": 659.9858,
+      "direction": "increases_sales"
+    }
+  ],
+  "Tamil Nadu": [
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 13452.54,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_1w",
+      "shap_value": 6161.1685,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 6036.856,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 5634.6147,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -4477.1934,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 3215.5977,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -2466.7012,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_4w",
+      "shap_value": -1788.9562,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 1730.0267,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_4w",
+      "shap_value": -1140.9612,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "month",
+      "shap_value": -1124.5935,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 1113.7494,
+      "direction": "increases_sales"
+    }
+  ],
+  "Telangana": [
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 7942.6572,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 7827.8154,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 6307.7334,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 6206.0283,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 6100.9707,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_1w",
+      "shap_value": 5347.5151,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 4251.6641,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -3827.8457,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "is_holiday_week",
+      "shap_value": 947.7942,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_4w",
+      "shap_value": -843.5275,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "month",
+      "shap_value": -655.9877,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_std_12w",
+      "shap_value": 595.3021,
+      "direction": "increases_sales"
+    }
+  ],
+  "Uttar Pradesh": [
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 9669.0449,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 8506.3223,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 4714.8994,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -4290.4629,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 4118.6265,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 2634.9717,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -2565.0847,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_1w",
+      "shap_value": 2410.3992,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 1663.6322,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_8w",
+      "shap_value": -1521.4066,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_std_12w",
+      "shap_value": 755.8348,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "is_holiday_week",
+      "shap_value": 498.0895,
+      "direction": "increases_sales"
+    }
+  ],
+  "West Bengal": [
+    {
+      "feature": "lag_1w",
+      "shap_value": 9342.4863,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_8w",
+      "shap_value": 3713.446,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "week_of_year",
+      "shap_value": -3448.2473,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_12w",
+      "shap_value": 2429.2805,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_mean_12w",
+      "shap_value": 2293.6399,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_4w",
+      "shap_value": 2100.5542,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_4w",
+      "shap_value": -1679.1779,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "lag_8w",
+      "shap_value": 1576.2319,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "lag_2w",
+      "shap_value": -1562.5781,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_mean_4w",
+      "shap_value": -1374.3893,
+      "direction": "decreases_sales"
+    },
+    {
+      "feature": "roll_std_12w",
+      "shap_value": 926.0562,
+      "direction": "increases_sales"
+    },
+    {
+      "feature": "roll_min_12w",
+      "shap_value": 889.3304,
+      "direction": "increases_sales"
+    }
+  ]
+}

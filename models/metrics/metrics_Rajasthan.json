@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Rajasthan",
+    "model": "ARIMA",
+    "MAE": 7937.1614,
+    "RMSE": 9220.4356,
+    "MAPE": 7.8887
+  },
+  {
+    "state": "Rajasthan",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Rajasthan",
+    "model": "XGBoost",
+    "MAE": 7815.7249,
+    "RMSE": 8925.6825,
+    "MAPE": 7.6749
+  },
+  {
+    "state": "Rajasthan",
+    "model": "LSTM",
+    "MAE": 7512.2516,
+    "RMSE": 8550.9644,
+    "MAPE": 7.267
+  }
+]

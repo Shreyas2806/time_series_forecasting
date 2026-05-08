@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Kerala",
+    "model": "ARIMA",
+    "MAE": 5663.9588,
+    "RMSE": 8164.4976,
+    "MAPE": 5.2132
+  },
+  {
+    "state": "Kerala",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Kerala",
+    "model": "XGBoost",
+    "MAE": 5364.4443,
+    "RMSE": 8678.2914,
+    "MAPE": 4.9315
+  },
+  {
+    "state": "Kerala",
+    "model": "LSTM",
+    "MAE": 4872.4262,
+    "RMSE": 7349.3084,
+    "MAPE": 4.5392
+  }
+]

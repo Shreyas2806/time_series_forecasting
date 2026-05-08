@@ -1,0 +1,488 @@
+{
+  "Delhi": {
+    "state": "Delhi",
+    "model_used": "ARIMA",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 136615.39,
+        "lower_ci": 111307.05,
+        "upper_ci": 161923.72
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 134076.5,
+        "lower_ci": 98285.11,
+        "upper_ci": 169867.89
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 130210.22,
+        "lower_ci": 86374.9,
+        "upper_ci": 174045.54
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 135701.32,
+        "lower_ci": 85084.65,
+        "upper_ci": 186317.99
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 133417.89,
+        "lower_ci": 76826.73,
+        "upper_ci": 190009.04
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 141305.88,
+        "lower_ci": 79313.37,
+        "upper_ci": 203298.38
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 137947.67,
+        "lower_ci": 70988.11,
+        "upper_ci": 204907.23
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 136273.46,
+        "lower_ci": 64690.68,
+        "upper_ci": 207856.24
+      }
+    ]
+  },
+  "Gujarat": {
+    "state": "Gujarat",
+    "model_used": "LSTM",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 144187.03
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 144167.44
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 144887.61
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 144056.66
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 145109.83
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 145706.53
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 145661.73
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 145930.78
+      }
+    ]
+  },
+  "Karnataka": {
+    "state": "Karnataka",
+    "model_used": "ARIMA",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 120305.42,
+        "lower_ci": 103849.28,
+        "upper_ci": 136761.57
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 115202.68,
+        "lower_ci": 98051.19,
+        "upper_ci": 132354.17
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 125004.51,
+        "lower_ci": 107853.02,
+        "upper_ci": 142156.0
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 118880.13,
+        "lower_ci": 101728.64,
+        "upper_ci": 136031.62
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 112290.59,
+        "lower_ci": 95139.1,
+        "upper_ci": 129442.08
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 124790.57,
+        "lower_ci": 107639.08,
+        "upper_ci": 141942.06
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 118703.96,
+        "lower_ci": 101552.47,
+        "upper_ci": 135855.45
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 121639.55,
+        "lower_ci": 104488.06,
+        "upper_ci": 138791.04
+      }
+    ]
+  },
+  "Kerala": {
+    "state": "Kerala",
+    "model_used": "LSTM",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 100541.67
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 100795.22
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 100721.02
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 100306.52
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 100983.23
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 101278.4
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 101591.96
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 101838.56
+      }
+    ]
+  },
+  "Maharashtra": {
+    "state": "Maharashtra",
+    "model_used": "ARIMA",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 141225.73,
+        "lower_ci": 125276.57,
+        "upper_ci": 157174.89
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 139934.16,
+        "lower_ci": 123119.72,
+        "upper_ci": 156748.6
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 139284.49,
+        "lower_ci": 122376.36,
+        "upper_ci": 156192.62
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 146244.87,
+        "lower_ci": 129326.33,
+        "upper_ci": 163163.41
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 144718.76,
+        "lower_ci": 127799.06,
+        "upper_ci": 161638.46
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 136977.2,
+        "lower_ci": 120057.37,
+        "upper_ci": 153897.02
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 141860.77,
+        "lower_ci": 124940.93,
+        "upper_ci": 158780.61
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 144270.59,
+        "lower_ci": 127350.74,
+        "upper_ci": 161190.43
+      }
+    ]
+  },
+  "Rajasthan": {
+    "state": "Rajasthan",
+    "model_used": "LSTM",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 118741.42
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 119142.43
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 119641.88
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 120288.14
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 121697.93
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 123048.57
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 125336.01
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 127592.85
+      }
+    ]
+  },
+  "Tamil Nadu": {
+    "state": "Tamil Nadu",
+    "model_used": "ARIMA",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 136433.01,
+        "lower_ci": 114585.58,
+        "upper_ci": 158280.44
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 134854.56,
+        "lower_ci": 108466.61,
+        "upper_ci": 161242.52
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 135511.33,
+        "lower_ci": 107871.64,
+        "upper_ci": 163151.02
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 136978.16,
+        "lower_ci": 108310.54,
+        "upper_ci": 165645.78
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 136180.48,
+        "lower_ci": 106360.14,
+        "upper_ci": 166000.82
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 136893.58,
+        "lower_ci": 106114.99,
+        "upper_ci": 167672.17
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 139328.09,
+        "lower_ci": 107476.21,
+        "upper_ci": 171179.97
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 138675.6,
+        "lower_ci": 105922.09,
+        "upper_ci": 171429.12
+      }
+    ]
+  },
+  "Telangana": {
+    "state": "Telangana",
+    "model_used": "ARIMA",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 95606.24,
+        "lower_ci": 84130.87,
+        "upper_ci": 107081.61
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 103619.94,
+        "lower_ci": 91296.45,
+        "upper_ci": 115943.43
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 93803.29,
+        "lower_ci": 81429.86,
+        "upper_ci": 106176.73
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 104165.21,
+        "lower_ci": 91791.78,
+        "upper_ci": 116538.65
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 103678.07,
+        "lower_ci": 91304.64,
+        "upper_ci": 116051.51
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 101225.63,
+        "lower_ci": 88852.2,
+        "upper_ci": 113599.07
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 103359.72,
+        "lower_ci": 90986.29,
+        "upper_ci": 115733.16
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 104809.46,
+        "lower_ci": 92436.03,
+        "upper_ci": 117182.9
+      }
+    ]
+  },
+  "Uttar Pradesh": {
+    "state": "Uttar Pradesh",
+    "model_used": "LSTM",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 122429.52
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 122297.84
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 122767.65
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 121973.51
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 122699.0
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 123841.64
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 124414.19
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 125419.69
+      }
+    ]
+  },
+  "West Bengal": {
+    "state": "West Bengal",
+    "model_used": "ARIMA",
+    "horizon": "8 weeks",
+    "forecast": [
+      {
+        "date": "2024-01-08",
+        "forecast": 106413.21,
+        "lower_ci": 88628.65,
+        "upper_ci": 124197.76
+      },
+      {
+        "date": "2024-01-15",
+        "forecast": 106411.81,
+        "lower_ci": 83057.03,
+        "upper_ci": 129766.58
+      },
+      {
+        "date": "2024-01-22",
+        "forecast": 104557.67,
+        "lower_ci": 78412.13,
+        "upper_ci": 130703.2
+      },
+      {
+        "date": "2024-01-29",
+        "forecast": 106044.84,
+        "lower_ci": 76925.68,
+        "upper_ci": 135164.01
+      },
+      {
+        "date": "2024-02-05",
+        "forecast": 105192.65,
+        "lower_ci": 73146.66,
+        "upper_ci": 137238.63
+      },
+      {
+        "date": "2024-02-12",
+        "forecast": 106233.02,
+        "lower_ci": 71624.2,
+        "upper_ci": 140841.84
+      },
+      {
+        "date": "2024-02-19",
+        "forecast": 105371.25,
+        "lower_ci": 68402.42,
+        "upper_ci": 142340.07
+      },
+      {
+        "date": "2024-02-26",
+        "forecast": 105843.41,
+        "lower_ci": 66630.96,
+        "upper_ci": 145055.85
+      }
+    ]
+  }
+}

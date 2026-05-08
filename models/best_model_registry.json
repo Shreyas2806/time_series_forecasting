@@ -1,0 +1,12 @@
+{
+  "Delhi": "ARIMA",
+  "Gujarat": "LSTM",
+  "Karnataka": "ARIMA",
+  "Kerala": "LSTM",
+  "Maharashtra": "ARIMA",
+  "Rajasthan": "LSTM",
+  "Tamil Nadu": "ARIMA",
+  "Telangana": "ARIMA",
+  "Uttar Pradesh": "LSTM",
+  "West Bengal": "ARIMA"
+}

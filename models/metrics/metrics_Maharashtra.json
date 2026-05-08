@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Maharashtra",
+    "model": "ARIMA",
+    "MAE": 4723.4318,
+    "RMSE": 5635.6726,
+    "MAPE": 2.5249
+  },
+  {
+    "state": "Maharashtra",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Maharashtra",
+    "model": "XGBoost",
+    "MAE": 11050.2126,
+    "RMSE": 15719.4085,
+    "MAPE": 5.7252
+  },
+  {
+    "state": "Maharashtra",
+    "model": "LSTM",
+    "MAE": 12531.846,
+    "RMSE": 19317.89,
+    "MAPE": 6.2273
+  }
+]

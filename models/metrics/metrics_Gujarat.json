@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Gujarat",
+    "model": "ARIMA",
+    "MAE": 11372.5191,
+    "RMSE": 16140.9002,
+    "MAPE": 7.1316
+  },
+  {
+    "state": "Gujarat",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Gujarat",
+    "model": "XGBoost",
+    "MAE": 10835.1887,
+    "RMSE": 14458.8431,
+    "MAPE": 6.9911
+  },
+  {
+    "state": "Gujarat",
+    "model": "LSTM",
+    "MAE": 9278.937,
+    "RMSE": 13882.2967,
+    "MAPE": 5.802
+  }
+]

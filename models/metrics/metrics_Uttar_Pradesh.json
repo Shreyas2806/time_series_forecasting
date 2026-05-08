@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Uttar Pradesh",
+    "model": "ARIMA",
+    "MAE": 7920.5154,
+    "RMSE": 9681.9952,
+    "MAPE": 6.5549
+  },
+  {
+    "state": "Uttar Pradesh",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Uttar Pradesh",
+    "model": "XGBoost",
+    "MAE": 8812.687,
+    "RMSE": 9667.2231,
+    "MAPE": 7.6088
+  },
+  {
+    "state": "Uttar Pradesh",
+    "model": "LSTM",
+    "MAE": 7941.4518,
+    "RMSE": 8763.0318,
+    "MAPE": 6.6169
+  }
+]

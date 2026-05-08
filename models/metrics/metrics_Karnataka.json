@@ -1,0 +1,30 @@
+[
+  {
+    "state": "Karnataka",
+    "model": "ARIMA",
+    "MAE": 8415.219,
+    "RMSE": 9144.135,
+    "MAPE": 5.6058
+  },
+  {
+    "state": "Karnataka",
+    "model": "Prophet",
+    "MAE": NaN,
+    "RMSE": NaN,
+    "MAPE": NaN
+  },
+  {
+    "state": "Karnataka",
+    "model": "XGBoost",
+    "MAE": 10797.8838,
+    "RMSE": 12570.8873,
+    "MAPE": 7.3608
+  },
+  {
+    "state": "Karnataka",
+    "model": "LSTM",
+    "MAE": 10510.4204,
+    "RMSE": 13878.7025,
+    "MAPE": 6.8547
+  }
+]

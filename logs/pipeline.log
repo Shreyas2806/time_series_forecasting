@@ -1,0 +1,989 @@
+2026-05-08 12:43:34 | INFO     | main | === TRAINING PIPELINE START ===
+2026-05-08 12:43:34 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 12:43:35 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 12:43:35 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 12:43:35 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 12:43:35 | INFO     | main | 
+--------------------------------------------------
+State: Delhi  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 12:43:36 | INFO     | src.train_arima | [ARIMA] Training Delhi on 149 weeks …
+2026-05-08 12:44:51 | INFO     | src.train_arima | [ARIMA] Delhi saved → D:\timeforecasting\models\saved_models\arima_Delhi.pkl
+2026-05-08 12:44:51 | INFO     | main |   [OK] ARIMA trained: {'state': 'Delhi', 'model': 'ARIMA', 'order': '(0, 1, 0)', 'seasonal_order': '(1, 0, 0, 52)'}
+2026-05-08 12:44:51 | INFO     | src.train_prophet | [Prophet] Training Delhi on 149 weeks …
+2026-05-08 12:44:51 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 12:44:51 | INFO     | src.train_xgboost | [XGBoost] Training Delhi on 149 weeks …
+2026-05-08 12:44:51 | INFO     | src.train_xgboost | [XGBoost] Delhi saved → D:\timeforecasting\models\saved_models\xgboost_Delhi.joblib
+2026-05-08 12:44:51 | INFO     | main |   [OK] XGBoost trained: {'state': 'Delhi', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 12:44:58 | INFO     | src.train_lstm | [LSTM] Training Delhi on 149 weeks …
+2026-05-08 12:45:03 | INFO     | src.train_lstm | [LSTM] Delhi saved → D:\timeforecasting\models\saved_models\lstm_Delhi.keras
+2026-05-08 12:45:03 | INFO     | main |   [OK] LSTM trained: {'state': 'Delhi', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 12:45:03 | INFO     | main | 
+--------------------------------------------------
+State: Gujarat  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 12:45:03 | INFO     | src.train_arima | [ARIMA] Training Gujarat on 149 weeks …
+2026-05-08 12:47:19 | INFO     | src.train_arima | [ARIMA] Gujarat saved → D:\timeforecasting\models\saved_models\arima_Gujarat.pkl
+2026-05-08 12:47:19 | INFO     | main |   [OK] ARIMA trained: {'state': 'Gujarat', 'model': 'ARIMA', 'order': '(0, 1, 2)', 'seasonal_order': '(0, 0, 1, 52)'}
+2026-05-08 12:47:19 | INFO     | src.train_prophet | [Prophet] Training Gujarat on 149 weeks …
+2026-05-08 12:47:19 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 12:47:19 | INFO     | src.train_xgboost | [XGBoost] Training Gujarat on 149 weeks …
+2026-05-08 12:47:19 | INFO     | src.train_xgboost | [XGBoost] Gujarat saved → D:\timeforecasting\models\saved_models\xgboost_Gujarat.joblib
+2026-05-08 12:47:19 | INFO     | main |   [OK] XGBoost trained: {'state': 'Gujarat', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 12:47:19 | INFO     | src.train_lstm | [LSTM] Training Gujarat on 149 weeks …
+2026-05-08 12:47:26 | INFO     | src.train_lstm | [LSTM] Gujarat saved → D:\timeforecasting\models\saved_models\lstm_Gujarat.keras
+2026-05-08 12:47:26 | INFO     | main |   [OK] LSTM trained: {'state': 'Gujarat', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 12:47:26 | INFO     | main | 
+--------------------------------------------------
+State: Karnataka  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 12:47:26 | INFO     | src.train_arima | [ARIMA] Training Karnataka on 149 weeks …
+2026-05-08 12:50:22 | INFO     | src.train_arima | [ARIMA] Karnataka saved → D:\timeforecasting\models\saved_models\arima_Karnataka.pkl
+2026-05-08 12:50:22 | INFO     | main |   [OK] ARIMA trained: {'state': 'Karnataka', 'model': 'ARIMA', 'order': '(0, 0, 1)', 'seasonal_order': '(0, 1, 0, 52)'}
+2026-05-08 12:50:22 | INFO     | src.train_prophet | [Prophet] Training Karnataka on 149 weeks …
+2026-05-08 12:50:22 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 12:50:22 | INFO     | src.train_xgboost | [XGBoost] Training Karnataka on 149 weeks …
+2026-05-08 12:50:22 | INFO     | src.train_xgboost | [XGBoost] Karnataka saved → D:\timeforecasting\models\saved_models\xgboost_Karnataka.joblib
+2026-05-08 12:50:22 | INFO     | main |   [OK] XGBoost trained: {'state': 'Karnataka', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 12:50:22 | INFO     | src.train_lstm | [LSTM] Training Karnataka on 149 weeks …
+2026-05-08 12:50:28 | INFO     | src.train_lstm | [LSTM] Karnataka saved → D:\timeforecasting\models\saved_models\lstm_Karnataka.keras
+2026-05-08 12:50:28 | INFO     | main |   [OK] LSTM trained: {'state': 'Karnataka', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 12:50:28 | INFO     | main | 
+--------------------------------------------------
+State: Kerala  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 12:50:28 | INFO     | src.train_arima | [ARIMA] Training Kerala on 149 weeks …
+2026-05-08 12:56:39 | INFO     | src.train_arima | [ARIMA] Kerala saved → D:\timeforecasting\models\saved_models\arima_Kerala.pkl
+2026-05-08 12:56:39 | INFO     | main |   [OK] ARIMA trained: {'state': 'Kerala', 'model': 'ARIMA', 'order': '(2, 1, 2)', 'seasonal_order': '(0, 0, 1, 52)'}
+2026-05-08 12:56:39 | INFO     | src.train_prophet | [Prophet] Training Kerala on 149 weeks …
+2026-05-08 12:56:39 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 12:56:39 | INFO     | src.train_xgboost | [XGBoost] Training Kerala on 149 weeks …
+2026-05-08 12:56:40 | INFO     | src.train_xgboost | [XGBoost] Kerala saved → D:\timeforecasting\models\saved_models\xgboost_Kerala.joblib
+2026-05-08 12:56:40 | INFO     | main |   [OK] XGBoost trained: {'state': 'Kerala', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 12:56:40 | INFO     | src.train_lstm | [LSTM] Training Kerala on 149 weeks …
+2026-05-08 12:56:46 | INFO     | src.train_lstm | [LSTM] Kerala saved → D:\timeforecasting\models\saved_models\lstm_Kerala.keras
+2026-05-08 12:56:46 | INFO     | main |   [OK] LSTM trained: {'state': 'Kerala', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 12:56:46 | INFO     | main | 
+--------------------------------------------------
+State: Maharashtra  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 12:56:46 | INFO     | src.train_arima | [ARIMA] Training Maharashtra on 149 weeks …
+2026-05-08 13:00:33 | INFO     | src.train_arima | [ARIMA] Maharashtra saved → D:\timeforecasting\models\saved_models\arima_Maharashtra.pkl
+2026-05-08 13:00:33 | INFO     | main |   [OK] ARIMA trained: {'state': 'Maharashtra', 'model': 'ARIMA', 'order': '(1, 0, 0)', 'seasonal_order': '(2, 1, 0, 52)'}
+2026-05-08 13:00:33 | INFO     | src.train_prophet | [Prophet] Training Maharashtra on 149 weeks …
+2026-05-08 13:00:33 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:00:33 | INFO     | src.train_xgboost | [XGBoost] Training Maharashtra on 149 weeks …
+2026-05-08 13:00:34 | INFO     | src.train_xgboost | [XGBoost] Maharashtra saved → D:\timeforecasting\models\saved_models\xgboost_Maharashtra.joblib
+2026-05-08 13:00:34 | INFO     | main |   [OK] XGBoost trained: {'state': 'Maharashtra', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 13:00:34 | INFO     | src.train_lstm | [LSTM] Training Maharashtra on 149 weeks …
+2026-05-08 13:00:39 | INFO     | src.train_lstm | [LSTM] Maharashtra saved → D:\timeforecasting\models\saved_models\lstm_Maharashtra.keras
+2026-05-08 13:00:39 | INFO     | main |   [OK] LSTM trained: {'state': 'Maharashtra', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 13:00:39 | INFO     | main | 
+--------------------------------------------------
+State: Rajasthan  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 13:00:39 | INFO     | src.train_arima | [ARIMA] Training Rajasthan on 149 weeks …
+2026-05-08 13:01:50 | INFO     | src.train_arima | [ARIMA] Rajasthan saved → D:\timeforecasting\models\saved_models\arima_Rajasthan.pkl
+2026-05-08 13:01:50 | INFO     | main |   [OK] ARIMA trained: {'state': 'Rajasthan', 'model': 'ARIMA', 'order': '(0, 1, 1)', 'seasonal_order': '(0, 0, 1, 52)'}
+2026-05-08 13:01:50 | INFO     | src.train_prophet | [Prophet] Training Rajasthan on 149 weeks …
+2026-05-08 13:01:50 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:01:50 | INFO     | src.train_xgboost | [XGBoost] Training Rajasthan on 149 weeks …
+2026-05-08 13:01:50 | INFO     | src.train_xgboost | [XGBoost] Rajasthan saved → D:\timeforecasting\models\saved_models\xgboost_Rajasthan.joblib
+2026-05-08 13:01:50 | INFO     | main |   [OK] XGBoost trained: {'state': 'Rajasthan', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 13:01:50 | INFO     | src.train_lstm | [LSTM] Training Rajasthan on 149 weeks …
+2026-05-08 13:01:56 | INFO     | src.train_lstm | [LSTM] Rajasthan saved → D:\timeforecasting\models\saved_models\lstm_Rajasthan.keras
+2026-05-08 13:01:56 | INFO     | main |   [OK] LSTM trained: {'state': 'Rajasthan', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 13:01:56 | INFO     | main | 
+--------------------------------------------------
+State: Tamil Nadu  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 13:01:56 | INFO     | src.train_arima | [ARIMA] Training Tamil Nadu on 149 weeks …
+2026-05-08 13:07:08 | INFO     | src.train_arima | [ARIMA] Tamil Nadu saved → D:\timeforecasting\models\saved_models\arima_Tamil_Nadu.pkl
+2026-05-08 13:07:08 | INFO     | main |   [OK] ARIMA trained: {'state': 'Tamil Nadu', 'model': 'ARIMA', 'order': '(1, 1, 3)', 'seasonal_order': '(0, 0, 1, 52)'}
+2026-05-08 13:07:08 | INFO     | src.train_prophet | [Prophet] Training Tamil Nadu on 149 weeks …
+2026-05-08 13:07:08 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:07:08 | INFO     | src.train_xgboost | [XGBoost] Training Tamil Nadu on 149 weeks …
+2026-05-08 13:07:08 | INFO     | src.train_xgboost | [XGBoost] Tamil Nadu saved → D:\timeforecasting\models\saved_models\xgboost_Tamil_Nadu.joblib
+2026-05-08 13:07:08 | INFO     | main |   [OK] XGBoost trained: {'state': 'Tamil Nadu', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 13:07:08 | INFO     | src.train_lstm | [LSTM] Training Tamil Nadu on 149 weeks …
+2026-05-08 13:07:13 | INFO     | src.train_lstm | [LSTM] Tamil Nadu saved → D:\timeforecasting\models\saved_models\lstm_Tamil_Nadu.keras
+2026-05-08 13:07:13 | INFO     | main |   [OK] LSTM trained: {'state': 'Tamil Nadu', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 13:07:13 | INFO     | main | 
+--------------------------------------------------
+State: Telangana  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 13:07:13 | INFO     | src.train_arima | [ARIMA] Training Telangana on 149 weeks …
+2026-05-08 13:08:39 | INFO     | src.train_arima | [ARIMA] Telangana saved → D:\timeforecasting\models\saved_models\arima_Telangana.pkl
+2026-05-08 13:08:39 | INFO     | main |   [OK] ARIMA trained: {'state': 'Telangana', 'model': 'ARIMA', 'order': '(0, 0, 2)', 'seasonal_order': '(0, 1, 0, 52)'}
+2026-05-08 13:08:39 | INFO     | src.train_prophet | [Prophet] Training Telangana on 149 weeks …
+2026-05-08 13:08:39 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:08:39 | INFO     | src.train_xgboost | [XGBoost] Training Telangana on 149 weeks …
+2026-05-08 13:08:40 | INFO     | src.train_xgboost | [XGBoost] Telangana saved → D:\timeforecasting\models\saved_models\xgboost_Telangana.joblib
+2026-05-08 13:08:40 | INFO     | main |   [OK] XGBoost trained: {'state': 'Telangana', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 13:08:40 | INFO     | src.train_lstm | [LSTM] Training Telangana on 149 weeks …
+2026-05-08 13:08:45 | INFO     | src.train_lstm | [LSTM] Telangana saved → D:\timeforecasting\models\saved_models\lstm_Telangana.keras
+2026-05-08 13:08:45 | INFO     | main |   [OK] LSTM trained: {'state': 'Telangana', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 13:08:45 | INFO     | main | 
+--------------------------------------------------
+State: Uttar Pradesh  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 13:08:45 | INFO     | src.train_arima | [ARIMA] Training Uttar Pradesh on 149 weeks …
+2026-05-08 13:09:53 | INFO     | src.train_arima | [ARIMA] Uttar Pradesh saved → D:\timeforecasting\models\saved_models\arima_Uttar_Pradesh.pkl
+2026-05-08 13:09:53 | INFO     | main |   [OK] ARIMA trained: {'state': 'Uttar Pradesh', 'model': 'ARIMA', 'order': '(0, 0, 2)', 'seasonal_order': '(0, 1, 0, 52)'}
+2026-05-08 13:09:53 | INFO     | src.train_prophet | [Prophet] Training Uttar Pradesh on 149 weeks …
+2026-05-08 13:09:53 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:09:53 | INFO     | src.train_xgboost | [XGBoost] Training Uttar Pradesh on 149 weeks …
+2026-05-08 13:09:54 | INFO     | src.train_xgboost | [XGBoost] Uttar Pradesh saved → D:\timeforecasting\models\saved_models\xgboost_Uttar_Pradesh.joblib
+2026-05-08 13:09:54 | INFO     | main |   [OK] XGBoost trained: {'state': 'Uttar Pradesh', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 13:09:54 | INFO     | src.train_lstm | [LSTM] Training Uttar Pradesh on 149 weeks …
+2026-05-08 13:09:59 | INFO     | src.train_lstm | [LSTM] Uttar Pradesh saved → D:\timeforecasting\models\saved_models\lstm_Uttar_Pradesh.keras
+2026-05-08 13:09:59 | INFO     | main |   [OK] LSTM trained: {'state': 'Uttar Pradesh', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 13:09:59 | INFO     | main | 
+--------------------------------------------------
+State: West Bengal  (157 weekly obs)
+--------------------------------------------------
+2026-05-08 13:09:59 | INFO     | src.train_arima | [ARIMA] Training West Bengal on 149 weeks …
+2026-05-08 13:13:24 | INFO     | src.train_arima | [ARIMA] West Bengal saved → D:\timeforecasting\models\saved_models\arima_West_Bengal.pkl
+2026-05-08 13:13:24 | INFO     | main |   [OK] ARIMA trained: {'state': 'West Bengal', 'model': 'ARIMA', 'order': '(2, 1, 0)', 'seasonal_order': '(0, 0, 1, 52)'}
+2026-05-08 13:13:24 | INFO     | src.train_prophet | [Prophet] Training West Bengal on 149 weeks …
+2026-05-08 13:13:24 | WARNING  | main |   [FAIL] Prophet: 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:13:24 | INFO     | src.train_xgboost | [XGBoost] Training West Bengal on 149 weeks …
+2026-05-08 13:13:24 | INFO     | src.train_xgboost | [XGBoost] West Bengal saved → D:\timeforecasting\models\saved_models\xgboost_West_Bengal.joblib
+2026-05-08 13:13:24 | INFO     | main |   [OK] XGBoost trained: {'state': 'West Bengal', 'model': 'XGBoost', 'n_features': 24}
+2026-05-08 13:13:24 | INFO     | src.train_lstm | [LSTM] Training West Bengal on 149 weeks …
+2026-05-08 13:13:29 | INFO     | src.train_lstm | [LSTM] West Bengal saved → D:\timeforecasting\models\saved_models\lstm_West_Bengal.keras
+2026-05-08 13:13:29 | INFO     | main |   [OK] LSTM trained: {'state': 'West Bengal', 'model': 'LSTM', 'epochs_trained': 100}
+2026-05-08 13:13:29 | INFO     | main | === TRAINING PIPELINE COMPLETE ===
+2026-05-08 13:15:59 | INFO     | main | === EVALUATION START ===
+2026-05-08 13:15:59 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 13:15:59 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 13:15:59 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 13:15:59 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 13:15:59 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 13:15:59 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 13:15:59 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 13:15:59 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 13:15:59 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 13:15:59 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 13:15:59 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 13:15:59 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 13:15:59 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 13:15:59 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 13:15:59 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 13:16:00 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 13:16:00 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 13:16:00 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 13:16:00 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 13:16:00 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 13:16:00 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 13:16:00 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 13:16:00 | INFO     | src.evaluate | Evaluating ARIMA on Delhi …
+2026-05-08 13:16:01 | INFO     | src.evaluate |   Delhi | ARIMA    → MAE=8520.92  RMSE=9228.52  MAPE=5.05%
+2026-05-08 13:16:01 | INFO     | src.evaluate | Evaluating Prophet on Delhi …
+2026-05-08 13:16:01 | WARNING  | src.evaluate |   Delhi | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:01 | INFO     | src.evaluate | Evaluating XGBoost on Delhi …
+2026-05-08 13:16:02 | INFO     | src.evaluate |   Delhi | XGBoost  → MAE=10194.42  RMSE=13044.34  MAPE=5.99%
+2026-05-08 13:16:02 | INFO     | src.evaluate | Evaluating LSTM on Delhi …
+2026-05-08 13:16:10 | INFO     | src.evaluate |   Delhi | LSTM     → MAE=10352.92  RMSE=12541.18  MAPE=6.05%
+2026-05-08 13:16:10 | INFO     | src.evaluate | Evaluating ARIMA on Gujarat …
+2026-05-08 13:16:11 | INFO     | src.evaluate |   Gujarat | ARIMA    → MAE=11372.52  RMSE=16140.90  MAPE=7.13%
+2026-05-08 13:16:11 | INFO     | src.evaluate | Evaluating Prophet on Gujarat …
+2026-05-08 13:16:11 | WARNING  | src.evaluate |   Gujarat | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:11 | INFO     | src.evaluate | Evaluating XGBoost on Gujarat …
+2026-05-08 13:16:11 | INFO     | src.evaluate |   Gujarat | XGBoost  → MAE=10835.19  RMSE=14458.84  MAPE=6.99%
+2026-05-08 13:16:11 | INFO     | src.evaluate | Evaluating LSTM on Gujarat …
+2026-05-08 13:16:12 | INFO     | src.evaluate |   Gujarat | LSTM     → MAE=9278.94  RMSE=13882.30  MAPE=5.80%
+2026-05-08 13:16:12 | INFO     | src.evaluate | Evaluating ARIMA on Karnataka …
+2026-05-08 13:16:12 | INFO     | src.evaluate |   Karnataka | ARIMA    → MAE=8415.22  RMSE=9144.14  MAPE=5.61%
+2026-05-08 13:16:12 | INFO     | src.evaluate | Evaluating Prophet on Karnataka …
+2026-05-08 13:16:12 | WARNING  | src.evaluate |   Karnataka | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:12 | INFO     | src.evaluate | Evaluating XGBoost on Karnataka …
+2026-05-08 13:16:12 | INFO     | src.evaluate |   Karnataka | XGBoost  → MAE=10797.88  RMSE=12570.89  MAPE=7.36%
+2026-05-08 13:16:12 | INFO     | src.evaluate | Evaluating LSTM on Karnataka …
+2026-05-08 13:16:14 | INFO     | src.evaluate |   Karnataka | LSTM     → MAE=10510.42  RMSE=13878.70  MAPE=6.85%
+2026-05-08 13:16:14 | INFO     | src.evaluate | Evaluating ARIMA on Kerala …
+2026-05-08 13:16:14 | INFO     | src.evaluate |   Kerala | ARIMA    → MAE=5663.96  RMSE=8164.50  MAPE=5.21%
+2026-05-08 13:16:14 | INFO     | src.evaluate | Evaluating Prophet on Kerala …
+2026-05-08 13:16:14 | WARNING  | src.evaluate |   Kerala | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:14 | INFO     | src.evaluate | Evaluating XGBoost on Kerala …
+2026-05-08 13:16:14 | INFO     | src.evaluate |   Kerala | XGBoost  → MAE=5364.44  RMSE=8678.29  MAPE=4.93%
+2026-05-08 13:16:14 | INFO     | src.evaluate | Evaluating LSTM on Kerala …
+2026-05-08 13:16:16 | INFO     | src.evaluate |   Kerala | LSTM     → MAE=4872.43  RMSE=7349.31  MAPE=4.54%
+2026-05-08 13:16:16 | INFO     | src.evaluate | Evaluating ARIMA on Maharashtra …
+2026-05-08 13:16:16 | INFO     | src.evaluate |   Maharashtra | ARIMA    → MAE=4723.43  RMSE=5635.67  MAPE=2.52%
+2026-05-08 13:16:16 | INFO     | src.evaluate | Evaluating Prophet on Maharashtra …
+2026-05-08 13:16:16 | WARNING  | src.evaluate |   Maharashtra | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:16 | INFO     | src.evaluate | Evaluating XGBoost on Maharashtra …
+2026-05-08 13:16:16 | INFO     | src.evaluate |   Maharashtra | XGBoost  → MAE=11050.21  RMSE=15719.41  MAPE=5.73%
+2026-05-08 13:16:16 | INFO     | src.evaluate | Evaluating LSTM on Maharashtra …
+2026-05-08 13:16:18 | INFO     | src.evaluate |   Maharashtra | LSTM     → MAE=12531.85  RMSE=19317.89  MAPE=6.23%
+2026-05-08 13:16:18 | INFO     | src.evaluate | Evaluating ARIMA on Rajasthan …
+2026-05-08 13:16:18 | INFO     | src.evaluate |   Rajasthan | ARIMA    → MAE=7937.16  RMSE=9220.44  MAPE=7.89%
+2026-05-08 13:16:18 | INFO     | src.evaluate | Evaluating Prophet on Rajasthan …
+2026-05-08 13:16:18 | WARNING  | src.evaluate |   Rajasthan | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:18 | INFO     | src.evaluate | Evaluating XGBoost on Rajasthan …
+2026-05-08 13:16:18 | INFO     | src.evaluate |   Rajasthan | XGBoost  → MAE=7815.72  RMSE=8925.68  MAPE=7.67%
+2026-05-08 13:16:18 | INFO     | src.evaluate | Evaluating LSTM on Rajasthan …
+2026-05-08 13:16:20 | INFO     | src.evaluate |   Rajasthan | LSTM     → MAE=7512.25  RMSE=8550.96  MAPE=7.27%
+2026-05-08 13:16:20 | INFO     | src.evaluate | Evaluating ARIMA on Tamil Nadu …
+2026-05-08 13:16:20 | INFO     | src.evaluate |   Tamil Nadu | ARIMA    → MAE=9449.50  RMSE=10145.25  MAPE=7.05%
+2026-05-08 13:16:20 | INFO     | src.evaluate | Evaluating Prophet on Tamil Nadu …
+2026-05-08 13:16:20 | WARNING  | src.evaluate |   Tamil Nadu | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:20 | INFO     | src.evaluate | Evaluating XGBoost on Tamil Nadu …
+2026-05-08 13:16:20 | INFO     | src.evaluate |   Tamil Nadu | XGBoost  → MAE=10863.65  RMSE=11964.37  MAPE=7.86%
+2026-05-08 13:16:20 | INFO     | src.evaluate | Evaluating LSTM on Tamil Nadu …
+2026-05-08 13:16:21 | INFO     | src.evaluate |   Tamil Nadu | LSTM     → MAE=12281.00  RMSE=13472.11  MAPE=9.35%
+2026-05-08 13:16:21 | INFO     | src.evaluate | Evaluating ARIMA on Telangana …
+2026-05-08 13:16:21 | INFO     | src.evaluate |   Telangana | ARIMA    → MAE=7724.63  RMSE=9271.70  MAPE=5.80%
+2026-05-08 13:16:21 | INFO     | src.evaluate | Evaluating Prophet on Telangana …
+2026-05-08 13:16:21 | WARNING  | src.evaluate |   Telangana | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:21 | INFO     | src.evaluate | Evaluating XGBoost on Telangana …
+2026-05-08 13:16:22 | INFO     | src.evaluate |   Telangana | XGBoost  → MAE=8333.17  RMSE=9978.43  MAPE=6.16%
+2026-05-08 13:16:22 | INFO     | src.evaluate | Evaluating LSTM on Telangana …
+2026-05-08 13:16:23 | INFO     | src.evaluate |   Telangana | LSTM     → MAE=6199.36  RMSE=10351.15  MAPE=4.28%
+2026-05-08 13:16:23 | INFO     | src.evaluate | Evaluating ARIMA on Uttar Pradesh …
+2026-05-08 13:16:23 | INFO     | src.evaluate |   Uttar Pradesh | ARIMA    → MAE=7920.52  RMSE=9682.00  MAPE=6.55%
+2026-05-08 13:16:23 | INFO     | src.evaluate | Evaluating Prophet on Uttar Pradesh …
+2026-05-08 13:16:23 | WARNING  | src.evaluate |   Uttar Pradesh | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:23 | INFO     | src.evaluate | Evaluating XGBoost on Uttar Pradesh …
+2026-05-08 13:16:23 | INFO     | src.evaluate |   Uttar Pradesh | XGBoost  → MAE=8812.69  RMSE=9667.22  MAPE=7.61%
+2026-05-08 13:16:23 | INFO     | src.evaluate | Evaluating LSTM on Uttar Pradesh …
+2026-05-08 13:16:25 | INFO     | src.evaluate |   Uttar Pradesh | LSTM     → MAE=7941.45  RMSE=8763.03  MAPE=6.62%
+2026-05-08 13:16:25 | INFO     | src.evaluate | Evaluating ARIMA on West Bengal …
+2026-05-08 13:16:25 | INFO     | src.evaluate |   West Bengal | ARIMA    → MAE=4750.58  RMSE=6321.69  MAPE=4.42%
+2026-05-08 13:16:25 | INFO     | src.evaluate | Evaluating Prophet on West Bengal …
+2026-05-08 13:16:25 | WARNING  | src.evaluate |   West Bengal | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:16:25 | INFO     | src.evaluate | Evaluating XGBoost on West Bengal …
+2026-05-08 13:16:25 | INFO     | src.evaluate |   West Bengal | XGBoost  → MAE=5122.06  RMSE=6698.64  MAPE=4.82%
+2026-05-08 13:16:25 | INFO     | src.evaluate | Evaluating LSTM on West Bengal …
+2026-05-08 13:16:27 | INFO     | src.evaluate |   West Bengal | LSTM     → MAE=11776.18  RMSE=12774.59  MAPE=11.88%
+2026-05-08 13:16:27 | INFO     | src.evaluate | Metrics summary saved → D:\timeforecasting\models\metrics\summary.csv
+2026-05-08 13:16:27 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Delhi_model_comparison.png
+2026-05-08 13:16:27 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Gujarat_model_comparison.png
+2026-05-08 13:16:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Karnataka_model_comparison.png
+2026-05-08 13:16:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Kerala_model_comparison.png
+2026-05-08 13:16:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Maharashtra_model_comparison.png
+2026-05-08 13:16:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Rajasthan_model_comparison.png
+2026-05-08 13:16:29 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Tamil Nadu_model_comparison.png
+2026-05-08 13:16:29 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Telangana_model_comparison.png
+2026-05-08 13:16:29 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Uttar Pradesh_model_comparison.png
+2026-05-08 13:16:29 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\West Bengal_model_comparison.png
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Delhi              → Best: ARIMA      (RMSE=9228.52)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Gujarat            → Best: LSTM       (RMSE=13882.30)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Karnataka          → Best: ARIMA      (RMSE=9144.14)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Kerala             → Best: LSTM       (RMSE=7349.31)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Maharashtra        → Best: ARIMA      (RMSE=5635.67)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Rajasthan          → Best: LSTM       (RMSE=8550.96)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Tamil Nadu         → Best: ARIMA      (RMSE=10145.25)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Telangana          → Best: ARIMA      (RMSE=9271.70)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   Uttar Pradesh      → Best: LSTM       (RMSE=8763.03)
+2026-05-08 13:16:29 | INFO     | src.model_selection |   West Bengal        → Best: ARIMA      (RMSE=6321.69)
+2026-05-08 13:16:29 | INFO     | src.model_selection | Best model registry saved → D:\timeforecasting\models\best_model_registry.json
+2026-05-08 13:16:29 | INFO     | main | Best model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 13:16:29 | INFO     | main | === EVALUATION COMPLETE ===
+2026-05-08 13:17:11 | INFO     | main | === FORECAST: Karnataka ===
+2026-05-08 13:17:11 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 13:17:11 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 13:17:11 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 13:17:11 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 13:17:11 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 13:17:11 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 13:17:11 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 13:17:11 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 13:17:11 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 13:17:11 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 13:17:11 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 13:17:12 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 13:17:12 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 13:17:12 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 13:17:12 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 13:17:12 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 13:17:12 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 13:17:12 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 13:17:12 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 13:17:12 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 13:17:12 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 13:17:12 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 13:17:12 | INFO     | src.forecasting | Loaded best-model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 13:17:12 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 13:20:51 | INFO     | forecasting | Forecast plot saved → D:\timeforecasting\plots\Karnataka_ARIMA_forecast.png
+2026-05-08 13:21:08 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 13:21:08 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 13:21:28 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 13:21:28 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 13:21:28 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 13:21:28 | INFO     | src.forecasting | Loaded best-model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 13:21:28 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 13:37:59 | INFO     | main | === EVALUATION START ===
+2026-05-08 13:37:59 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 13:38:00 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 13:38:00 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 13:38:00 | INFO     | src.evaluate | Evaluating ARIMA on Delhi …
+2026-05-08 13:38:01 | INFO     | src.evaluate |   Delhi | ARIMA    → MAE=8520.92  RMSE=9228.52  MAPE=5.05%
+2026-05-08 13:38:01 | INFO     | src.evaluate | Evaluating Prophet on Delhi …
+2026-05-08 13:38:01 | WARNING  | src.evaluate |   Delhi | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:01 | INFO     | src.evaluate | Evaluating XGBoost on Delhi …
+2026-05-08 13:38:01 | INFO     | src.evaluate |   Delhi | XGBoost  → MAE=10194.42  RMSE=13044.34  MAPE=5.99%
+2026-05-08 13:38:01 | INFO     | src.evaluate | Evaluating LSTM on Delhi …
+2026-05-08 13:38:09 | INFO     | src.evaluate |   Delhi | LSTM     → MAE=10352.92  RMSE=12541.18  MAPE=6.05%
+2026-05-08 13:38:09 | INFO     | src.evaluate | Evaluating ARIMA on Gujarat …
+2026-05-08 13:38:09 | INFO     | src.evaluate |   Gujarat | ARIMA    → MAE=11372.52  RMSE=16140.90  MAPE=7.13%
+2026-05-08 13:38:09 | INFO     | src.evaluate | Evaluating Prophet on Gujarat …
+2026-05-08 13:38:09 | WARNING  | src.evaluate |   Gujarat | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:09 | INFO     | src.evaluate | Evaluating XGBoost on Gujarat …
+2026-05-08 13:38:09 | INFO     | src.evaluate |   Gujarat | XGBoost  → MAE=10835.19  RMSE=14458.84  MAPE=6.99%
+2026-05-08 13:38:09 | INFO     | src.evaluate | Evaluating LSTM on Gujarat …
+2026-05-08 13:38:10 | INFO     | src.evaluate |   Gujarat | LSTM     → MAE=9278.94  RMSE=13882.30  MAPE=5.80%
+2026-05-08 13:38:10 | INFO     | src.evaluate | Evaluating ARIMA on Karnataka …
+2026-05-08 13:38:11 | INFO     | src.evaluate |   Karnataka | ARIMA    → MAE=8415.22  RMSE=9144.14  MAPE=5.61%
+2026-05-08 13:38:11 | INFO     | src.evaluate | Evaluating Prophet on Karnataka …
+2026-05-08 13:38:11 | WARNING  | src.evaluate |   Karnataka | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:11 | INFO     | src.evaluate | Evaluating XGBoost on Karnataka …
+2026-05-08 13:38:11 | INFO     | src.evaluate |   Karnataka | XGBoost  → MAE=10797.88  RMSE=12570.89  MAPE=7.36%
+2026-05-08 13:38:11 | INFO     | src.evaluate | Evaluating LSTM on Karnataka …
+2026-05-08 13:38:12 | INFO     | src.evaluate |   Karnataka | LSTM     → MAE=10510.42  RMSE=13878.70  MAPE=6.85%
+2026-05-08 13:38:12 | INFO     | src.evaluate | Evaluating ARIMA on Kerala …
+2026-05-08 13:38:12 | INFO     | src.evaluate |   Kerala | ARIMA    → MAE=5663.96  RMSE=8164.50  MAPE=5.21%
+2026-05-08 13:38:12 | INFO     | src.evaluate | Evaluating Prophet on Kerala …
+2026-05-08 13:38:12 | WARNING  | src.evaluate |   Kerala | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:12 | INFO     | src.evaluate | Evaluating XGBoost on Kerala …
+2026-05-08 13:38:13 | INFO     | src.evaluate |   Kerala | XGBoost  → MAE=5364.44  RMSE=8678.29  MAPE=4.93%
+2026-05-08 13:38:13 | INFO     | src.evaluate | Evaluating LSTM on Kerala …
+2026-05-08 13:38:14 | INFO     | src.evaluate |   Kerala | LSTM     → MAE=4872.43  RMSE=7349.31  MAPE=4.54%
+2026-05-08 13:38:14 | INFO     | src.evaluate | Evaluating ARIMA on Maharashtra …
+2026-05-08 13:38:14 | INFO     | src.evaluate |   Maharashtra | ARIMA    → MAE=4723.43  RMSE=5635.67  MAPE=2.52%
+2026-05-08 13:38:14 | INFO     | src.evaluate | Evaluating Prophet on Maharashtra …
+2026-05-08 13:38:14 | WARNING  | src.evaluate |   Maharashtra | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:14 | INFO     | src.evaluate | Evaluating XGBoost on Maharashtra …
+2026-05-08 13:38:14 | INFO     | src.evaluate |   Maharashtra | XGBoost  → MAE=11050.21  RMSE=15719.41  MAPE=5.73%
+2026-05-08 13:38:14 | INFO     | src.evaluate | Evaluating LSTM on Maharashtra …
+2026-05-08 13:38:16 | INFO     | src.evaluate |   Maharashtra | LSTM     → MAE=12531.85  RMSE=19317.89  MAPE=6.23%
+2026-05-08 13:38:16 | INFO     | src.evaluate | Evaluating ARIMA on Rajasthan …
+2026-05-08 13:38:16 | INFO     | src.evaluate |   Rajasthan | ARIMA    → MAE=7937.16  RMSE=9220.44  MAPE=7.89%
+2026-05-08 13:38:16 | INFO     | src.evaluate | Evaluating Prophet on Rajasthan …
+2026-05-08 13:38:16 | WARNING  | src.evaluate |   Rajasthan | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:16 | INFO     | src.evaluate | Evaluating XGBoost on Rajasthan …
+2026-05-08 13:38:17 | INFO     | src.evaluate |   Rajasthan | XGBoost  → MAE=7815.72  RMSE=8925.68  MAPE=7.67%
+2026-05-08 13:38:17 | INFO     | src.evaluate | Evaluating LSTM on Rajasthan …
+2026-05-08 13:38:19 | INFO     | src.evaluate |   Rajasthan | LSTM     → MAE=7512.25  RMSE=8550.96  MAPE=7.27%
+2026-05-08 13:38:19 | INFO     | src.evaluate | Evaluating ARIMA on Tamil Nadu …
+2026-05-08 13:38:19 | INFO     | src.evaluate |   Tamil Nadu | ARIMA    → MAE=9449.50  RMSE=10145.25  MAPE=7.05%
+2026-05-08 13:38:19 | INFO     | src.evaluate | Evaluating Prophet on Tamil Nadu …
+2026-05-08 13:38:19 | WARNING  | src.evaluate |   Tamil Nadu | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:19 | INFO     | src.evaluate | Evaluating XGBoost on Tamil Nadu …
+2026-05-08 13:38:19 | INFO     | src.evaluate |   Tamil Nadu | XGBoost  → MAE=10863.65  RMSE=11964.37  MAPE=7.86%
+2026-05-08 13:38:19 | INFO     | src.evaluate | Evaluating LSTM on Tamil Nadu …
+2026-05-08 13:38:20 | INFO     | src.evaluate |   Tamil Nadu | LSTM     → MAE=12281.00  RMSE=13472.11  MAPE=9.35%
+2026-05-08 13:38:20 | INFO     | src.evaluate | Evaluating ARIMA on Telangana …
+2026-05-08 13:38:20 | INFO     | src.evaluate |   Telangana | ARIMA    → MAE=7724.63  RMSE=9271.70  MAPE=5.80%
+2026-05-08 13:38:20 | INFO     | src.evaluate | Evaluating Prophet on Telangana …
+2026-05-08 13:38:20 | WARNING  | src.evaluate |   Telangana | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:20 | INFO     | src.evaluate | Evaluating XGBoost on Telangana …
+2026-05-08 13:38:21 | INFO     | src.evaluate |   Telangana | XGBoost  → MAE=8333.17  RMSE=9978.43  MAPE=6.16%
+2026-05-08 13:38:21 | INFO     | src.evaluate | Evaluating LSTM on Telangana …
+2026-05-08 13:38:22 | INFO     | src.evaluate |   Telangana | LSTM     → MAE=6199.36  RMSE=10351.15  MAPE=4.28%
+2026-05-08 13:38:22 | INFO     | src.evaluate | Evaluating ARIMA on Uttar Pradesh …
+2026-05-08 13:38:22 | INFO     | src.evaluate |   Uttar Pradesh | ARIMA    → MAE=7920.52  RMSE=9682.00  MAPE=6.55%
+2026-05-08 13:38:22 | INFO     | src.evaluate | Evaluating Prophet on Uttar Pradesh …
+2026-05-08 13:38:22 | WARNING  | src.evaluate |   Uttar Pradesh | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:22 | INFO     | src.evaluate | Evaluating XGBoost on Uttar Pradesh …
+2026-05-08 13:38:22 | INFO     | src.evaluate |   Uttar Pradesh | XGBoost  → MAE=8812.69  RMSE=9667.22  MAPE=7.61%
+2026-05-08 13:38:22 | INFO     | src.evaluate | Evaluating LSTM on Uttar Pradesh …
+2026-05-08 13:38:24 | INFO     | src.evaluate |   Uttar Pradesh | LSTM     → MAE=7941.45  RMSE=8763.03  MAPE=6.62%
+2026-05-08 13:38:24 | INFO     | src.evaluate | Evaluating ARIMA on West Bengal …
+2026-05-08 13:38:24 | INFO     | src.evaluate |   West Bengal | ARIMA    → MAE=4750.58  RMSE=6321.69  MAPE=4.42%
+2026-05-08 13:38:24 | INFO     | src.evaluate | Evaluating Prophet on West Bengal …
+2026-05-08 13:38:24 | WARNING  | src.evaluate |   West Bengal | Prophet: FAILED – 'Prophet' object has no attribute 'stan_backend'
+2026-05-08 13:38:24 | INFO     | src.evaluate | Evaluating XGBoost on West Bengal …
+2026-05-08 13:38:24 | INFO     | src.evaluate |   West Bengal | XGBoost  → MAE=5122.06  RMSE=6698.64  MAPE=4.82%
+2026-05-08 13:38:24 | INFO     | src.evaluate | Evaluating LSTM on West Bengal …
+2026-05-08 13:38:26 | INFO     | src.evaluate |   West Bengal | LSTM     → MAE=11776.18  RMSE=12774.59  MAPE=11.88%
+2026-05-08 13:38:26 | INFO     | src.evaluate | Metrics summary saved → D:\timeforecasting\models\metrics\summary.csv
+2026-05-08 13:38:26 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Delhi_model_comparison.png
+2026-05-08 13:38:26 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Gujarat_model_comparison.png
+2026-05-08 13:38:27 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Karnataka_model_comparison.png
+2026-05-08 13:38:27 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Kerala_model_comparison.png
+2026-05-08 13:38:27 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Maharashtra_model_comparison.png
+2026-05-08 13:38:27 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Rajasthan_model_comparison.png
+2026-05-08 13:38:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Tamil Nadu_model_comparison.png
+2026-05-08 13:38:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Telangana_model_comparison.png
+2026-05-08 13:38:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\Uttar Pradesh_model_comparison.png
+2026-05-08 13:38:28 | INFO     | forecasting | Comparison plot saved → D:\timeforecasting\plots\West Bengal_model_comparison.png
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Delhi              → Best: ARIMA      (RMSE=9228.52)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Gujarat            → Best: LSTM       (RMSE=13882.30)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Karnataka          → Best: ARIMA      (RMSE=9144.14)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Kerala             → Best: LSTM       (RMSE=7349.31)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Maharashtra        → Best: ARIMA      (RMSE=5635.67)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Rajasthan          → Best: LSTM       (RMSE=8550.96)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Tamil Nadu         → Best: ARIMA      (RMSE=10145.25)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Telangana          → Best: ARIMA      (RMSE=9271.70)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   Uttar Pradesh      → Best: LSTM       (RMSE=8763.03)
+2026-05-08 13:38:28 | INFO     | src.model_selection |   West Bengal        → Best: ARIMA      (RMSE=6321.69)
+2026-05-08 13:38:28 | INFO     | src.model_selection | Best model registry saved → D:\timeforecasting\models\best_model_registry.json
+2026-05-08 13:38:28 | INFO     | main | Best model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 13:38:28 | INFO     | main | === EVALUATION COMPLETE ===
+2026-05-08 13:40:43 | INFO     | main | === FORECAST: Karnataka ===
+2026-05-08 13:40:43 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 13:40:44 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 13:40:44 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 13:40:44 | INFO     | src.forecasting | Loaded best-model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 13:40:44 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 13:42:19 | INFO     | main | Starting API server at http://0.0.0.0:8000
+2026-05-08 13:42:19 | INFO     | main | Swagger docs → http://0.0.0.0:8000/docs
+2026-05-08 13:43:30 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 13:45:27 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 13:45:27 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 13:46:47 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 13:46:47 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 13:48:54 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 13:48:54 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 13:50:07 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 13:50:07 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 13:50:07 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 13:50:07 | INFO     | src.forecasting | Loaded best-model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 13:50:07 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 17:52:07 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 17:52:07 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 17:52:21 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 17:52:21 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 17:52:29 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 17:52:29 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 17:53:27 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 17:53:27 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 17:53:48 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 17:53:48 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 17:54:04 | INFO     | main | Starting API server at http://127.0.0.1:8001
+2026-05-08 17:54:04 | INFO     | main | Swagger docs → http://127.0.0.1:8001/docs
+2026-05-08 17:54:20 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 17:54:21 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 17:54:21 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 17:54:21 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:00:57 | INFO     | precompute | Loading data ...
+2026-05-08 18:00:57 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:00:58 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:00:58 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:00:58 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:00:58 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:00:58 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:00:58 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:00:58 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:00:58 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:00:58 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:00:58 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:00:59 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:00:59 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:00:59 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:00:59 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:00:59 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:00:59 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:00:59 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:00:59 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:00:59 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:00:59 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:00:59 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:00:59 | INFO     | precompute | Pre-computing forecasts ...
+2026-05-08 18:00:59 | INFO     | src.forecasting | Loaded best-model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 18:00:59 | INFO     | precompute |   Forecasting Delhi ...
+2026-05-08 18:00:59 | INFO     | src.forecasting | Forecasting Delhi with ARIMA …
+2026-05-08 18:01:00 | INFO     | precompute |   Forecasting Gujarat ...
+2026-05-08 18:01:00 | INFO     | src.forecasting | Forecasting Gujarat with LSTM …
+2026-05-08 18:01:30 | INFO     | precompute |   Forecasting Karnataka ...
+2026-05-08 18:01:30 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 18:01:30 | INFO     | precompute |   Forecasting Kerala ...
+2026-05-08 18:01:30 | INFO     | src.forecasting | Forecasting Kerala with LSTM …
+2026-05-08 18:01:40 | INFO     | precompute |   Forecasting Maharashtra ...
+2026-05-08 18:01:40 | INFO     | src.forecasting | Forecasting Maharashtra with ARIMA …
+2026-05-08 18:01:55 | INFO     | precompute |   Forecasting Rajasthan ...
+2026-05-08 18:01:55 | INFO     | src.forecasting | Forecasting Rajasthan with LSTM …
+2026-05-08 18:02:07 | INFO     | precompute |   Forecasting Tamil Nadu ...
+2026-05-08 18:02:07 | INFO     | src.forecasting | Forecasting Tamil Nadu with ARIMA …
+2026-05-08 18:02:09 | INFO     | precompute |   Forecasting Telangana ...
+2026-05-08 18:02:09 | INFO     | src.forecasting | Forecasting Telangana with ARIMA …
+2026-05-08 18:02:09 | INFO     | precompute |   Forecasting Uttar Pradesh ...
+2026-05-08 18:02:09 | INFO     | src.forecasting | Forecasting Uttar Pradesh with LSTM …
+2026-05-08 18:02:19 | INFO     | precompute |   Forecasting West Bengal ...
+2026-05-08 18:02:19 | INFO     | src.forecasting | Forecasting West Bengal with ARIMA …
+2026-05-08 18:02:20 | INFO     | precompute | Forecasts cached -> models/cache/all_forecasts.json
+2026-05-08 18:02:20 | INFO     | precompute | Pre-computing anomalies ...
+2026-05-08 18:02:20 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:02:22 | INFO     | src.anomaly_detection | [Anomaly] Gujarat: 8 anomalous weeks detected
+2026-05-08 18:02:23 | INFO     | src.anomaly_detection | [Anomaly] Karnataka: 8 anomalous weeks detected
+2026-05-08 18:02:24 | INFO     | src.anomaly_detection | [Anomaly] Kerala: 8 anomalous weeks detected
+2026-05-08 18:02:25 | INFO     | src.anomaly_detection | [Anomaly] Maharashtra: 8 anomalous weeks detected
+2026-05-08 18:02:26 | INFO     | src.anomaly_detection | [Anomaly] Rajasthan: 8 anomalous weeks detected
+2026-05-08 18:02:27 | INFO     | src.anomaly_detection | [Anomaly] Tamil Nadu: 8 anomalous weeks detected
+2026-05-08 18:02:28 | INFO     | src.anomaly_detection | [Anomaly] Telangana: 8 anomalous weeks detected
+2026-05-08 18:02:29 | INFO     | src.anomaly_detection | [Anomaly] Uttar Pradesh: 8 anomalous weeks detected
+2026-05-08 18:02:30 | INFO     | src.anomaly_detection | [Anomaly] West Bengal: 8 anomalous weeks detected
+2026-05-08 18:02:30 | INFO     | precompute | Anomalies cached -> models/cache/all_anomalies.json
+2026-05-08 18:02:30 | INFO     | precompute | Pre-computing SHAP explanations ...
+2026-05-08 18:02:33 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:02:34 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Gujarat_shap_importance.png
+2026-05-08 18:02:34 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Karnataka_shap_importance.png
+2026-05-08 18:02:35 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Kerala_shap_importance.png
+2026-05-08 18:02:35 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Maharashtra_shap_importance.png
+2026-05-08 18:02:36 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Rajasthan_shap_importance.png
+2026-05-08 18:02:36 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Tamil Nadu_shap_importance.png
+2026-05-08 18:02:36 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Telangana_shap_importance.png
+2026-05-08 18:02:37 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Uttar Pradesh_shap_importance.png
+2026-05-08 18:02:37 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\West Bengal_shap_importance.png
+2026-05-08 18:02:37 | INFO     | precompute | SHAP cached -> models/cache/all_shap.json
+2026-05-08 18:02:37 | INFO     | precompute | 
+[DONE] All data pre-computed. Dashboard will now load instantly.
+2026-05-08 18:03:48 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:03:50 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:16:27 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 18:16:27 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 18:16:38 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:16:39 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:16:39 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:16:39 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:16:40 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:16:41 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:19:28 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 18:19:28 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 18:19:42 | INFO     | main | Starting API server at http://127.0.0.1:8001
+2026-05-08 18:19:42 | INFO     | main | Swagger docs → http://127.0.0.1:8001/docs
+2026-05-08 18:19:52 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:19:53 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:19:57 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:19:57 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:23:27 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:23:27 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:23:27 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:23:27 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:23:28 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:23:28 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:23:47 | INFO     | main | Starting API server at http://127.0.0.1:8001
+2026-05-08 18:23:47 | INFO     | main | Swagger docs → http://127.0.0.1:8001/docs
+2026-05-08 18:23:54 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:23:55 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:24:08 | INFO     | src.anomaly_detection | [Anomaly] Karnataka: 8 anomalous weeks detected
+2026-05-08 18:24:09 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Karnataka_shap_importance.png
+2026-05-08 18:24:28 | INFO     | src.anomaly_detection | [Anomaly] Karnataka: 8 anomalous weeks detected
+2026-05-08 18:24:29 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Karnataka_shap_importance.png
+2026-05-08 18:28:43 | INFO     | main | Starting API server at http://127.0.0.1:8001
+2026-05-08 18:28:43 | INFO     | main | Swagger docs → http://127.0.0.1:8001/docs
+2026-05-08 18:28:48 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:28:49 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:28:49 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:28:49 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:28:50 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:29:32 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:29:32 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:40:58 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:40:59 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:40:59 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:40:59 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:46:44 | INFO     | main | Starting API server at http://127.0.0.1:8001
+2026-05-08 18:46:44 | INFO     | main | Swagger docs → http://127.0.0.1:8001/docs
+2026-05-08 18:46:49 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:46:50 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:46:50 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:46:50 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:46:51 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:54:27 | INFO     | main | Starting API server at http://127.0.0.1:8000
+2026-05-08 18:54:27 | INFO     | main | Swagger docs → http://127.0.0.1:8000/docs
+2026-05-08 18:57:54 | INFO     | main | Starting API server at http://127.0.0.1:8001
+2026-05-08 18:57:54 | INFO     | main | Swagger docs → http://127.0.0.1:8001/docs
+2026-05-08 18:57:58 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:57:59 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:57:59 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:57:59 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:58:00 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:58:00 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:58:00 | INFO     | src.forecasting | Loaded best-model registry: {'Delhi': 'ARIMA', 'Gujarat': 'LSTM', 'Karnataka': 'ARIMA', 'Kerala': 'LSTM', 'Maharashtra': 'ARIMA', 'Rajasthan': 'LSTM', 'Tamil Nadu': 'ARIMA', 'Telangana': 'ARIMA', 'Uttar Pradesh': 'LSTM', 'West Bengal': 'ARIMA'}
+2026-05-08 18:58:00 | INFO     | src.forecasting | Forecasting Delhi with ARIMA …
+2026-05-08 18:58:02 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:58:02 | ERROR    | src.api | Anomaly error for Delhi: Out of range float values are not JSON compliant
+2026-05-08 18:58:03 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:58:15 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:58:16 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:58:16 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:58:16 | INFO     | src.forecasting | Forecasting Delhi with ARIMA …
+2026-05-08 18:58:16 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 18:58:17 | ERROR    | src.api | Anomaly error for Delhi: Out of range float values are not JSON compliant
+2026-05-08 18:58:17 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
+2026-05-08 18:58:24 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 18:58:25 | INFO     | src.anomaly_detection | [Anomaly] Karnataka: 8 anomalous weeks detected
+2026-05-08 18:58:26 | ERROR    | src.api | Anomaly error for Karnataka: Out of range float values are not JSON compliant
+2026-05-08 18:58:26 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Karnataka_shap_importance.png
+2026-05-08 18:58:33 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 18:58:33 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 18:58:33 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 18:58:33 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 18:58:33 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 18:58:33 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 18:58:33 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 18:58:33 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 18:58:33 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 18:58:33 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 18:58:33 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 18:58:34 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 18:58:34 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 18:58:34 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 18:58:34 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 18:58:34 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 18:58:34 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 18:58:34 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 18:58:34 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 18:58:34 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 18:58:34 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 18:58:34 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 18:58:34 | INFO     | src.forecasting | Forecasting Karnataka with ARIMA …
+2026-05-08 18:58:34 | INFO     | src.anomaly_detection | [Anomaly] Karnataka: 8 anomalous weeks detected
+2026-05-08 18:58:35 | ERROR    | src.api | Anomaly error for Karnataka: Out of range float values are not JSON compliant
+2026-05-08 18:58:35 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Karnataka_shap_importance.png
+2026-05-08 19:05:39 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 19:05:40 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 19:05:40 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 19:05:40 | INFO     | src.forecasting | Forecasting Delhi with ARIMA …
+2026-05-08 19:06:05 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 19:06:05 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 19:06:05 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 19:06:06 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 19:06:06 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 19:06:06 | INFO     | src.data_loader | Loading dataset from: D:\timeforecasting\data\dataset.xlsx
+2026-05-08 19:06:06 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.data_loader | Loaded 10,950 rows | States: 10 | Range: 2021-01-01 → 2023-12-31
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Delhi
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Delhi: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Gujarat
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Gujarat: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Karnataka
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Karnataka: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Kerala
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Kerala: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Maharashtra
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Maharashtra: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Rajasthan
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Rajasthan: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Tamil Nadu
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Tamil Nadu: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Telangana
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Telangana: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → Uttar Pradesh
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   Uttar Pradesh: 157 weekly points
+2026-05-08 19:06:07 | INFO     | src.preprocessing | Preprocessing → West Bengal
+2026-05-08 19:06:07 | INFO     | src.preprocessing |   West Bengal: 157 weekly points
+2026-05-08 19:06:08 | INFO     | src.forecasting | Forecasting Delhi with ARIMA …
+2026-05-08 19:06:48 | INFO     | src.anomaly_detection | [Anomaly] Delhi: 8 anomalous weeks detected
+2026-05-08 19:06:50 | INFO     | src.explainability | [SHAP] Plot saved -> D:\timeforecasting\plots\Delhi_shap_importance.png
